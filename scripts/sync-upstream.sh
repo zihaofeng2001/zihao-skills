@@ -15,6 +15,11 @@ MAPPINGS=(
   "Adkid-Zephyr/anti-defensive-writing-Skill|LICENSE|anti-defensive-writing/LICENSE"
   "petergyang/no-ai-slop|skills/no-ai-slop|no-ai-slop/skills/no-ai-slop"
   "petergyang/no-ai-slop|LICENSE|no-ai-slop/LICENSE"
+  "blader/humanizer|SKILL.md|humanizer/skills/humanizer/SKILL.md"
+  "blader/humanizer|agents|humanizer/skills/humanizer/agents"
+  "blader/humanizer|LICENSE|humanizer/LICENSE"
+  "google-gemini/demolab|skills/deep-research|deep-research/skills/deep-research"
+  "google-gemini/demolab|LICENSE|deep-research/LICENSE"
 )
 
 for m in "${MAPPINGS[@]}"; do

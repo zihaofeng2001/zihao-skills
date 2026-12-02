@@ -14,6 +14,8 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
 | `nature-figure` | [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) (Apache-2.0) | nature-figure, nature-shared (shared references it reads via `../nature-shared/`) |
 | `anti-defensive-writing` | [Adkid-Zephyr/anti-defensive-writing-Skill](https://github.com/Adkid-Zephyr/anti-defensive-writing-Skill) (MIT) | anti-defensive-writing-en (English version only) |
 | `no-ai-slop` | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) (MIT) | no-ai-slop |
+| `humanizer` | [blader/humanizer](https://github.com/blader/humanizer) (MIT) | humanizer (root `SKILL.md` and `agents/`) |
+| `deep-research` | [google-gemini/demolab](https://github.com/google-gemini/demolab) (Apache-2.0) | deep-research (this skill only) |
 
 ## Install
 
@@ -27,6 +29,8 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
   claude plugin install nature-figure@zihao-skills
   claude plugin install anti-defensive-writing@zihao-skills
   claude plugin install no-ai-slop@zihao-skills
+  claude plugin install humanizer@zihao-skills
+  claude plugin install deep-research@zihao-skills
   ```
 
 ## Add another skill

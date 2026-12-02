@@ -1,0 +1,7 @@
+{
+  "name": "humanizer",
+  "description": "blader's humanizer skill, mirrored from blader/humanizer",
+  "author": { "name": "blader" },
+  "homepage": "https://github.com/blader/humanizer",
+  "license": "MIT"
+}

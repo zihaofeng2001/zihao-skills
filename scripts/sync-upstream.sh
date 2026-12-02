@@ -20,6 +20,7 @@ MAPPINGS=(
   "blader/humanizer|LICENSE|humanizer/LICENSE"
   "google-gemini/demolab|skills/deep-research|deep-research/skills/deep-research"
   "google-gemini/demolab|LICENSE|deep-research/LICENSE"
+  "QingYunA/answer-me-with-html|skills|answer-me-with-html"
 )
 
 for m in "${MAPPINGS[@]}"; do

@@ -32,6 +32,11 @@
       "name": "deep-research",
       "description": "Gemini DemoLab deep-research: multi-agent research with parallel subagents and a cited report",
       "source": "./plugins/deep-research"
+    },
+    {
+      "name": "answer-me-with-html",
+      "description": "Answer me with HTML: turn an answer into a one-page visual HTML explainer (bundled am CLI, clean/config commands)",
+      "source": "./plugins/answer-me-with-html"
     }
   ]
 }

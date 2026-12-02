@@ -37,6 +37,11 @@
       "name": "answer-me-with-html",
       "description": "Answer me with HTML: turn an answer into a one-page visual HTML explainer (bundled am CLI, clean/config commands)",
       "source": "./plugins/answer-me-with-html"
+    },
+    {
+      "name": "reframe",
+      "description": "pstack reframe: teach the expert terms for what you're building and rewrite your description with them (/reframe)",
+      "source": "./plugins/reframe"
     }
   ]
 }

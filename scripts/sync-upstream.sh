@@ -21,6 +21,8 @@ MAPPINGS=(
   "google-gemini/demolab|skills/deep-research|deep-research/skills/deep-research"
   "google-gemini/demolab|LICENSE|deep-research/LICENSE"
   "QingYunA/answer-me-with-html|skills|answer-me-with-html"
+  "cursor/plugins|pstack/skills/reframe|reframe/skills/reframe"
+  "cursor/plugins|pstack/LICENSE|reframe/LICENSE"
 )
 
 for m in "${MAPPINGS[@]}"; do

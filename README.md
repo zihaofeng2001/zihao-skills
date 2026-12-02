@@ -17,6 +17,7 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
 | `humanizer` | [blader/humanizer](https://github.com/blader/humanizer) (MIT) | humanizer (root `SKILL.md` and `agents/`) |
 | `deep-research` | [google-gemini/demolab](https://github.com/google-gemini/demolab) (Apache-2.0) | deep-research (this skill only) |
 | `answer-me-with-html` | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) (MIT) | answer-me-with-html, plus `clean` and `config` commands (upstream's `skills/` plugin folder, including its own `plugin.json`) |
+| `reframe` | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) (MIT, pstack) | reframe (this skill only; run it with `/reframe`) |
 
 ## Install
 
@@ -33,6 +34,7 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
   claude plugin install humanizer@zihao-skills
   claude plugin install deep-research@zihao-skills
   claude plugin install answer-me-with-html@zihao-skills
+  claude plugin install reframe@zihao-skills
   ```
 
 ## Add another skill

@@ -1,0 +1,7 @@
+{
+  "name": "reframe",
+  "description": "The reframe skill from Lauren Tan's pstack, mirrored from cursor/plugins",
+  "author": { "name": "Lauren Tan" },
+  "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+  "license": "MIT"
+}

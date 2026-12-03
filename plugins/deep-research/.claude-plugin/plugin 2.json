@@ -1,0 +1,7 @@
+{
+  "name": "deep-research",
+  "description": "Gemini DemoLab's deep-research skill, mirrored from google-gemini/demolab",
+  "author": { "name": "Google" },
+  "homepage": "https://github.com/google-gemini/demolab/tree/main/skills/deep-research",
+  "license": "Apache-2.0"
+}

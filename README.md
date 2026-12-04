@@ -17,6 +17,7 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
 | `deep-research` | [google-gemini/demolab](https://github.com/google-gemini/demolab) (Apache-2.0) | deep-research (this skill only) |
 | `answer-me-with-html` | [QingYunA/answer-me-with-html](https://github.com/QingYunA/answer-me-with-html) (MIT) | answer-me-with-html, plus `clean` and `config` commands (upstream's `skills/` plugin folder, including its own `plugin.json`) |
 | `reframe` | [cursor/plugins](https://github.com/cursor/plugins/tree/main/pstack) (MIT, pstack) | reframe (this skill only; run it with `/reframe`) |
+| `ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT) | ponytail, ponytail-audit, ponytail-review, ponytail-debt, ponytail-gain, ponytail-help (skills only; upstream's hooks, always-on activation and task board are left out) |
 
 ## Install
 
@@ -33,6 +34,7 @@ A GitHub Action (`.github/workflows/sync-upstream.yml`) runs
   claude plugin install deep-research@zihao-skills
   claude plugin install answer-me-with-html@zihao-skills
   claude plugin install reframe@zihao-skills
+  claude plugin install ponytail@zihao-skills
   ```
 
 ## Add another skill

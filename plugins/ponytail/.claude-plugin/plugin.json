@@ -1,0 +1,7 @@
+{
+  "name": "ponytail",
+  "description": "Dietrich Gebert's ponytail skills, mirrored from DietrichGebert/ponytail (skills only, no hooks)",
+  "author": { "name": "Dietrich Gebert" },
+  "homepage": "https://github.com/DietrichGebert/ponytail",
+  "license": "MIT"
+}

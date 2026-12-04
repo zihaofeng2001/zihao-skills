@@ -37,6 +37,11 @@
       "name": "reframe",
       "description": "pstack reframe: teach the expert terms for what you're building and rewrite your description with them (/reframe)",
       "source": "./plugins/reframe"
+    },
+    {
+      "name": "ponytail",
+      "description": "Ponytail: lazy senior dev mode (smallest change that fully solves the task), plus audit, review, debt, gain and help skills",
+      "source": "./plugins/ponytail"
     }
   ]
 }

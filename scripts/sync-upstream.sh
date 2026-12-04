@@ -21,6 +21,8 @@ MAPPINGS=(
   "QingYunA/answer-me-with-html|skills|answer-me-with-html"
   "cursor/plugins|pstack/skills/reframe|reframe/skills/reframe"
   "cursor/plugins|pstack/LICENSE|reframe/LICENSE"
+  "DietrichGebert/ponytail|skills|ponytail/skills"
+  "DietrichGebert/ponytail|LICENSE|ponytail/LICENSE"
 )
 
 for m in "${MAPPINGS[@]}"; do

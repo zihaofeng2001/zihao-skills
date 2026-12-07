@@ -21,6 +21,8 @@ MAPPINGS=(
   "QingYunA/answer-me-with-html|skills|answer-me-with-html"
   "cursor/plugins|pstack/skills/reframe|reframe/skills/reframe"
   "cursor/plugins|pstack/LICENSE|reframe/LICENSE"
+  "cursor/plugins|pstack/skills/in-your-own-words|in-your-own-words/skills/in-your-own-words"
+  "cursor/plugins|pstack/LICENSE|in-your-own-words/LICENSE"
   "DietrichGebert/ponytail|skills|ponytail/skills"
   "DietrichGebert/ponytail|LICENSE|ponytail/LICENSE"
 )

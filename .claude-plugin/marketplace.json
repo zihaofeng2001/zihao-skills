@@ -42,6 +42,11 @@
       "name": "ponytail",
       "description": "Ponytail: lazy senior dev mode (smallest change that fully solves the task), plus audit, review, debt, gain and help skills",
       "source": "./plugins/ponytail"
+    },
+    {
+      "name": "in-your-own-words",
+      "description": "pstack in-your-own-words: restate the user's goals and the problem they're solving in your own words (/in-your-own-words)",
+      "source": "./plugins/in-your-own-words"
     }
   ]
 }
